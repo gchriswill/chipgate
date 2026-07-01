@@ -15,6 +15,7 @@
 		D9DA4F9A1BDD91D500775B4C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D9DA4F981BDD91D500775B4C /* LaunchScreen.storyboard */; };
 		D9DA4FA51BDD91D500775B4C /* ChipgateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9DA4FA41BDD91D500775B4C /* ChipgateTests.swift */; };
 		D9DA4FB01BDD91D500775B4C /* ChipgateUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9DA4FAF1BDD91D500775B4C /* ChipgateUITests.swift */; };
+		D9DA4FBE1BDD944800775B4C /* libMobileGestalt.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = D9DA4FBD1BDD944800775B4C /* libMobileGestalt.tbd */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +50,7 @@
 		D9DA4FAB1BDD91D500775B4C /* ChipgateUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChipgateUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D9DA4FAF1BDD91D500775B4C /* ChipgateUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChipgateUITests.swift; sourceTree = "<group>"; };
 		D9DA4FB11BDD91D500775B4C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D9DA4FBD1BDD944800775B4C /* libMobileGestalt.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libMobileGestalt.tbd; path = usr/lib/libMobileGestalt.tbd; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,6 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D9DA4FBE1BDD944800775B4C /* libMobileGestalt.tbd in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +82,7 @@
 		D9DA4F801BDD91D500775B4C = {
 			isa = PBXGroup;
 			children = (
+				D9DA4FBD1BDD944800775B4C /* libMobileGestalt.tbd */,
 				D9DA4F8B1BDD91D500775B4C /* Chipgate */,
 				D9DA4FA31BDD91D500775B4C /* ChipgateTests */,
 				D9DA4FAE1BDD91D500775B4C /* ChipgateUITests */,
@@ -196,6 +200,7 @@
 				TargetAttributes = {
 					D9DA4F881BDD91D500775B4C = {
 						CreatedOnToolsVersion = 7.1;
+						DevelopmentTeam = A3RWZMX5HE;
 					};
 					D9DA4F9F1BDD91D500775B4C = {
 						CreatedOnToolsVersion = 7.1;
@@ -403,10 +408,12 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_FILE = Chipgate/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = me.gchriswill.Chipgate;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -414,10 +421,12 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_FILE = Chipgate/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = me.gchriswill.Chipgate;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -488,6 +497,7 @@
 				D9DA4FB61BDD91D500775B4C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		D9DA4FB71BDD91D500775B4C /* Build configuration list for PBXNativeTarget "ChipgateTests" */ = {
 			isa = XCConfigurationList;
@@ -496,6 +506,7 @@
 				D9DA4FB91BDD91D500775B4C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		D9DA4FBA1BDD91D500775B4C /* Build configuration list for PBXNativeTarget "ChipgateUITests" */ = {
 			isa = XCConfigurationList;
@@ -504,6 +515,7 @@
 				D9DA4FBC1BDD91D500775B4C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 
